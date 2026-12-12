@@ -1,0 +1,9 @@
+#NetBeans private configuration
+nbproject/private/
+
+# Compiled files
+build/
+dist/
+
+# Temporary files
+*.log
