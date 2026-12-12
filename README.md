@@ -64,12 +64,12 @@ The application provides the following functionalities:
 ## Project Structure
 
 ```text
-Assessment_Project/
-├── public_html/
-     ├── index.html
-     ├── js/
-     │   └── index.js
-     └── README.md
+Student-Enrollment-System/
+│
+├── index.html
+├── js/
+│   └── index.js
+└── README.md
 ```
 
 *Note: The folder structure above is illustrative; adjust it if your actual project structure differs.*
