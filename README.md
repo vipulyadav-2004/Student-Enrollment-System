@@ -72,7 +72,6 @@ Student-Enrollment-System/
 └── README.md
 ```
 
-*Note: The folder structure above is illustrative; adjust it if your actual project structure differs.*
 
 ## Project Status
 
