@@ -1,9 +1,15 @@
-#NetBeans private configuration
+
+# NetBeans private configuration
 nbproject/private/
 
-# Compiled files
+# Generated build files
 build/
 dist/
 
-# Temporary files
+# Temporary and log files
 *.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
